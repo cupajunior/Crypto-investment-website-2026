@@ -1,0 +1,6 @@
+{
+  "name": "CoinAstra - Crypto Investment Platform",
+  "description": "Modern, secure cryptocurrency investment platform with real-time market data, multi-asset ledger wallets, dynamic investment plans, compound yields, KYC, and admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
